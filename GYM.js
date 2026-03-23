@@ -68,8 +68,10 @@ function submitForm() {
     }
 }
 function yoga() {
-    document.getElementById("content").innerHTML = 
-    "<img src='https://images.unsplash.com/photo-1544367567-0f2fcb009e0b' width='300'>";
+    document.getElementById("content").innerHTML = `
+        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b" width="300">
+        <img src="https://t4.ftcdn.net/jpg/01/00/79/11/240_F_100791194_KbCZy9jdhOOF8yjZr4xBVkwCdBMzipVt.jpg" width="300">
+    `;
 }
 
 function Exercise() {
@@ -78,6 +80,8 @@ function Exercise() {
 }
 
 function Diet() {
-    document.getElementById("content").innerHTML = 
-    "<img src='https://images.unsplash.com/photo-1490645935967-10de6ba17061' width='300'>";
+    document.getElementById("content").innerHTML = `
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061" width="300">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" width="300">
+    `;
 }
