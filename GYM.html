@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fitness Gym</title>
+<link rel="stylesheet" href="GYM.css">
+</head>
+<body >
+
+<header>
+<h1>Fitness Gym</h1>
+<nav>
+<a href="#">Home</a>
+<a href="#plans">Plans</a>
+<a href="#contact">Contact</a>
+<a href="#login">Login</a> 
+</nav>
+</header>
+
+<section class="hero">
+<h2>Transform Your Body</h2>
+<p>Join the best gym today</p>
+<button class="btn" onclick="joinNow()">Join Now</button>
+</section>
+<section class="demo">
+    <div id="navbardemo">
+    <button class="navbtn" onclick="yoga()">Yoga</button>
+    <button class="navbtn" onclick="Exercise()">Exercise</button>
+    <button class="navbtn" onclick="Diet()">Diet</button>
+</div>
+</section>
+<div id="content"></div>
+<section class="section" id="plans">
+<h2>Membership Plans</h2>
+<div class="cards">
+<div class="card">
+<h3>Basic</h3>
+<p>₹999/month</p>
+<button class="btn" onclick="selectPlan('Basic')">Select</button>
+</div>
+<div class="card">
+<h3>Standard</h3>
+<p>₹1499/month</p>
+<button class="btn" onclick="selectPlan('Standard')">Select</button>
+</div>
+<div class="card">
+<h3>Premium</h3>
+<p>₹1999/month</p>
+<button class="btn" onclick="selectPlan('Premium')">Select</button>
+</div>
+</div>
+</section>
+
+<section class="section" id="contact">
+    <h2>Login / Signup</h2>
+<h2>Contact Us</h2>
+<input type="text" id="name" placeholder="Enter Name"><br><br>
+<input type="email" id="email" placeholder="Enter Email"><br><br>
+<button class="btn" onclick="submitForm()">Submit</button>
+</section>
+
+<footer>
+    <div>6398443479 ayushtiw@gmail.com</div>
+<p>© 2026 Fitness Gym</p>
+</footer>
+
+<script src="GYM.js"></script>
+</body>
+</html>
